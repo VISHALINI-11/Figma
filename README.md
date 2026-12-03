@@ -1,13 +1,16 @@
 # Figma
-Ex08 Event Registration Web Application
+
+Ex08: Event Registration Web Application
+
 Date:
-AIM:
+
+## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
 
-UI DESIGN TOOL:
+## UI DESIGN TOOL:
 Figma
 
-DESIGN STEPS:
+## DESIGN STEPS:
 Step 1:
 Use frames to represent screens or sections.
 
@@ -32,7 +35,9 @@ Link frames to show navigation or interactions.
 Step 7:
 Select the specific frame while generating code using Anima plugin.
 
-CODE:
-OUTPUT:
-RESULT:
+## CODE:
+
+## OUTPUT:
+
+## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
