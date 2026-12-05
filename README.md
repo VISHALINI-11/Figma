@@ -1,6 +1,6 @@
 # Figma
 
-## Ex08: Event Registration Web Application
+## Ex09: Event Registration Web Application
 
 ## Date:05-12-2026
 
