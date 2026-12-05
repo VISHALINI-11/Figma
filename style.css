@@ -1,17 +1,219 @@
-* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 
-body { background: #f3f5fb; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
 
-nav { display: flex; justify-content: space-between; padding: 16px 40px; background: white; }
-nav a { margin-left: 20px; text-decoration: none; color: #333; }
+body {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  color: #ffffff;
+}
 
-header { text-align: center; padding: 60px 20px; }
-header h1 { font-size: 40px; margin-bottom: 10px; }
+a { text-decoration: none; color: inherit; }
 
-form { max-width: 450px; margin: 0 auto 50px; background: white; padding: 30px; border-radius: 10px; }
-form h2 { margin-bottom: 15px; }
-input, select { width: 100%; padding: 12px; margin-bottom: 14px; border: 1px solid #ccc; border-radius: 6px; }
+/* ================= PAGE 1 : HOME ================= */
+.home-body {
+  background: #1a1a1a;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
 
-button { width: 100%; padding: 12px; background: pink; color: white; border: none; border-radius: 6px; font-size: 16px; }
+.home-page {
+  width: 100%;
+  max-width: 1280px;
+  min-height: 100vh;
+  padding: 40px 50px 60px;
+  background: linear-gradient(180deg, #4a3f94 0%, #2c2f7c 35%, #1c2468 70%, #1b2a6b 100%);
+}
 
-footer { background: #222; color: white; text-align: center; padding: 20px; }
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo { font-size: 34px; font-weight: 700; letter-spacing: 1px; }
+
+.nav-links { display: flex; gap: 60px; font-size: 20px; font-weight: 500; }
+.nav-links a:hover { color: #c9b8ff; }
+
+.nav-buttons { display: flex; gap: 30px; }
+
+.btn-signin, .btn-contact {
+  padding: 8px 28px;
+  font-size: 22px;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+.btn-signin  { background: #7b66d9; color: #ffffff; }
+.btn-contact { background: #e6e6e6; color: #3a3a3a; }
+.btn-signin:hover, .btn-contact:hover { transform: translateY(-2px); opacity: 0.9; }
+
+.hero { margin-top: 40px; text-align: center; }
+
+.date-pill {
+  display: inline-block;
+  background: #ffffff;
+  color: #1c1c1c;
+  font-size: 28px;
+  font-weight: 700;
+  padding: 10px 40px;
+  border-radius: 40px;
+}
+
+.hero-title {
+  text-align: left;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 30px 0 0 20px;
+}
+
+.hero-sub {
+  font-size: 24px;
+  font-weight: 500;
+  text-align: left;
+  margin: 40px 0 0 220px;
+  line-height: 1.5;
+}
+.hero-sub span { display: block; text-align: right; margin-right: 220px; }
+
+.info-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 200px;
+  margin-top: 70px;
+  flex-wrap: wrap;
+}
+
+.info-pill {
+  background: #ffffff;
+  color: #1c1c1c;
+  font-size: 26px;
+  font-weight: 600;
+  padding: 8px 45px;
+  border-radius: 30px;
+}
+.info-pill.time { font-size: 22px; font-weight: 700; padding: 10px 28px; }
+
+.btn-register-now {
+  display: inline-block;
+  margin-top: 50px;
+  background: #0f1535;
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 700;
+  padding: 12px 80px;
+  border-radius: 40px;
+  transition: 0.3s;
+}
+.btn-register-now:hover { background: #232b5e; transform: scale(1.05); }
+
+.event-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 90px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+}
+
+.event-card {
+  width: 250px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #5d479b;
+  border-radius: 40px;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.25;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: 0.3s;
+}
+.event-card:hover { transform: translateY(-8px); background: #6f58b5; }
+
+/* ============ PAGE 2 : STUDENT REGISTRATION ============ */
+.reg-body {
+  background: #2d3380;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.reg-page {
+  width: 100%;
+  max-width: 1180px;
+  padding: 40px 20px 70px;
+  background: linear-gradient(180deg, #8e7bc0 0%, #8667b3 60%, #6e5a9c 100%);
+  text-align: center;
+}
+
+.reg-title {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 70px;
+}
+
+.reg-form {
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 62px;
+}
+
+.reg-form input {
+  width: 100%;
+  height: 78px;
+  background: #e8eae6;
+  border: none;
+  outline: none;
+  padding: 0 52px;
+  font-family: inherit;
+  font-size: 26px;
+  color: #222222;
+}
+.reg-form input::placeholder { color: #333333; }
+.reg-form input:focus { box-shadow: 0 0 0 3px #5d3f8a; }
+
+.btn-register {
+  margin-top: 5px;
+  background: #6b3f8f;
+  color: #ffffff;
+  border: none;
+  font-family: inherit;
+  font-size: 36px;
+  font-weight: 700;
+  padding: 14px 110px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-register:hover { background: #532f73; transform: scale(1.05); }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .home-page { padding: 25px 20px 40px; }
+  .nav-links { gap: 25px; font-size: 16px; }
+  .btn-signin, .btn-contact { font-size: 16px; padding: 6px 18px; }
+  .hero-title { font-size: 36px; margin-left: 0; }
+  .hero-sub { font-size: 18px; margin-left: 0; }
+  .hero-sub span { margin-right: 0; }
+  .info-row { gap: 20px; }
+  .event-cards { gap: 30px; }
+  .reg-title { font-size: 30px; margin-bottom: 40px; }
+  .reg-form { gap: 30px; }
+  .reg-form input { height: 60px; font-size: 20px; padding: 0 25px; }
+  .btn-register { font-size: 26px; padding: 12px 70px; }
+}
